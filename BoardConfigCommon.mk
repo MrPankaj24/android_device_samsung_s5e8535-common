@@ -115,6 +115,7 @@ BOARD_USES_GENERIC_KERNEL_IMAGE := true
 BOARD_RAMDISK_USE_LZ4 := true
 BOARD_DTB_CFG := $(COMMON_PATH)/configs/kernel/s5e8535.cfg
 BOARD_DTBO_CFG := $(COMMON_PATH)/configs/kernel/$(PRODUCT_DEVICE).cfg
+TARGET_KERNEL_CONFIG_EXT += $(COMMON_PATH)/configs/kernel/no_trim_ksyms.config
 
 BOARD_BOOTCONFIG := buildtime_bootconfig=enable
 
