@@ -154,7 +154,7 @@ BOARD_RECOVERYIMAGE_PARTITION_SIZE := 100663296
 TARGET_RELEASETOOLS_EXTENSIONS := $(COMMON_PATH)/releasetools
 
 # Security patch level
-VENDOR_SECURITY_PATCH := 2026-05-05
+VENDOR_SECURITY_PATCH := 2026-11-05
 
 # Sepolicy
 BOARD_SEPOLICY_TEE_FLAVOR := teegris
@@ -162,6 +162,7 @@ include device/lineage/sepolicy/exynos/sepolicy.mk
 include device/samsung_slsi/sepolicy/sepolicy.mk
 
 BOARD_VENDOR_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/vendor
+SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(COMMON_PATH)/sepolicy/private
 
 # USB gadget
 $(call soong_config_set,samsungUsbGadgetVars,gadget_name,13200000.dwc3)

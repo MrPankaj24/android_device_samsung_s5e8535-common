@@ -18,4 +18,10 @@
 <resources>
     <!-- Threshold in micro watts above which a charger is rated as "fast"; 2.16A @ 5V  -->
     <integer name="config_chargingFastThreshold">10800000</integer>
+
+    <!-- Exynos battery/current_now reports mA instead of uA; normalize by 1000/1 -->
+    <integer name="config_currentInfoDivider" translatable="false">1</integer>
+
+    <!-- Limit AOD refresh rate to 60Hz -->
+    <integer name="config_aodMaxRefreshRate">60</integer>
 </resources>
